@@ -1,8 +1,8 @@
 extends Node
 
 
-@export var mod_id: String = ""
-@export var pack_name: = "mod"
+@export var mod_id: String = "stamper"
+@export var pack_name: = "stamper"
 @export var pack_zip: = false
 @export var separate_cache_pack: = true
 @export var create_distribution_zip: = true
