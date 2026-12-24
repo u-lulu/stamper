@@ -3,7 +3,7 @@
 	"assets_only": false,
 	"packs":[
 		{
-			"path":"stamper.pck"
+			"path":"mod.pck"
 		}
 	]
 }
