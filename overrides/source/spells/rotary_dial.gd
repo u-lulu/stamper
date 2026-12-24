@@ -1,4 +1,4 @@
-extends "res://source/spells/wax_letter_stamp.gd"
+extends "res://source/spells/rotary_dial.gd"
 
 
 func get_hv_frames() -> Vector2i:
